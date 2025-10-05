@@ -1,0 +1,12 @@
+site_name: Git Real-World Mistakes
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Common Mistakes: common-mistakes.md
+  - Best Practices: best-practices.md
+  - Branching Strategies: branching-strategies.md
+  - Collaboration: collaboration.md
+  - Advanced Git: advanced-git.md
+  - Detailed Explanations: detailed-explanations.md
+  - War Stories: war-stories.md
